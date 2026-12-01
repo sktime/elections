@@ -1,4 +1,4 @@
-# sktime Elections Candidate Statement - Srujan Ptwardhan
+# sktime Elections Candidate Statement - Srujan Patwardhan
 
 I am Srujan Patwardhan, a core developer and contributor to sktime. My contributions have primarily focused on the deep learning module and pretraining/finetuning implementations. Beyond my technical contributions, I have been actively engaged with the sktime community through regular participation in community meetings and discussions.
 
