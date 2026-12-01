@@ -2,9 +2,9 @@
 
 This folder contains candidate statements for the 2026 council elections.
 
-[Srujan Patwardhan](https://github.com/sktime/elections/blob/main/2026-candidate-statements/patwardhan_srujan.md)
-
 [Onyeka, Ugochukwu](https://github.com/sktime/elections/blob/main/2026-candidate-statements/onyeka_ugochukwu.md)
+
+[Patwardhan, Srujan](https://github.com/sktime/elections/blob/main/2026-candidate-statements/patwardhan_srujan.md)
 
 [Rovira, Marc](https://github.com/sktime/elections/blob/main/2026-candidate-statements/rovira_marc.md)
 
